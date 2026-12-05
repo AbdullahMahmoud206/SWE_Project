@@ -17,9 +17,9 @@
 - **State:** 
     - [State_Diagram.md](Diagrams/State_Diagram.md)
 - **Activity:**
-     - [Activity_Diagrams.md](Diagrams/Activity_Diagrams)
+     - [Activity_Diagrams.md](Diagrams/Activity_Diagrams.md)
 - **Class:** 
-    - [ClassDiagram.md](Diagrams/ClassDiagram/ClassDiagram.md)
+    - [ClassDiagram.md](Diagrams/ClassDiagram.md)
 
 ## Academic Context
 
