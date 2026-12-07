@@ -184,14 +184,14 @@ classDiagram
     Sensor <|-- DHT11Sensor
     Sensor <|-- TEMT6000Sensor
 
-    %% Hardware Composition & Association
-    ESP32Device "1" *-- "1..*" Sensor : integrates
+    %% Hardware Aggregation, Composition & Association
+    ESP32Device "1" o-- "1..*" Sensor : integrates
     ESP32Device "1" *-- "1..*" GPIO : controls
     Sensor "1" --> "1" GPIO : communicates via
 
     %% Domain Ownership & Associations
     User "1" --> "0..*" ESP32Device : manages
-    ESP32Device "1" *-- "0..*" SensorReading : produces
+    ESP32Device "1" --> "0..*" SensorReading : produces
     ESP32Device "1" *-- "1..*" AlertThreshold : configured with
     Alert "1" *-- "1..*" Violation : aggregates
     ESP32Device "1" --> "0..*" Alert : triggers
