@@ -1,4 +1,5 @@
 # Smart Environment Station - Class Diagram
+
 ## This class diagram represents the structure of the Smart Environment Station system, illustrating the relationships between its classes and their attributes and methods.
 
 ```mermaid
@@ -209,6 +210,7 @@ classDiagram
     DataReceiver --> AlertEngine : forwards valid readings
     AlertEngine --> NotificationService : requests push alert
     NotificationService --> User : notifies
+    NotificationService ..> AlertEngine : gets alert
     MobileAppUI --> QueryService : requests readings & alerts
     MobileAppUI --> ConfigurationManager : manages devices & thresholds
 ```
