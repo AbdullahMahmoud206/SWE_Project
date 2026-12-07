@@ -193,7 +193,7 @@ classDiagram
     User "1" --> "0..*" ESP32Device : manages
     ESP32Device "1" --> "0..*" SensorReading : produces
     ESP32Device "1" *-- "1..*" AlertThreshold : configured with
-    Alert "1" *-- "1..*" Violation : aggregates
+    Alert "1" o-- "1..*" Violation : aggregates
     ESP32Device "1" --> "0..*" Alert : triggers
 
     %% Enum Dependencies
